@@ -96,10 +96,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "بيتا",
+        "en": "Beta",
+        "translitLatin": "byta",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -107,11 +108,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ v/, (/ b/ before a consonant, at the end of a word, or in a name)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 2
     },
     {
       "id": "gamma",
@@ -128,10 +131,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "غما",
+        "en": "Gamma",
+        "translitLatin": "gamma",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -139,11 +143,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ɣ/, / g/ (before / e̞/ or / i/), /ŋ/ (before / g/ or / k/)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 3
     },
     {
       "id": "dalda",
@@ -160,10 +166,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "دلتا",
+        "en": "Dalda",
+        "translitLatin": "delta",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -171,11 +178,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ð/, (/ d/ in a name)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 4
     },
     {
       "id": "ei",
@@ -192,10 +201,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "إي",
+        "en": "Ei",
+        "translitLatin": "ei",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -203,11 +213,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ e̞/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 5
     },
     {
       "id": "sou",
@@ -224,10 +236,11 @@
       "noExampleWords": true,
       "name": {
         "coptic": null,
-        "ar": null,
+        "ar": "سوو",
         "en": null,
-        "translitLatin": null,
-        "source": null,
+        "translitLatin": "cou",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -235,11 +248,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 6
     },
     {
       "id": "zeta",
@@ -256,10 +271,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "زيتا",
+        "en": "Zeta",
+        "translitLatin": "zyta",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -267,11 +283,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ z/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 7
     },
     {
       "id": "eta",
@@ -288,10 +306,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "إيتا",
+        "en": "Eta",
+        "translitLatin": "yta",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -299,11 +318,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ iː/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 8
     },
     {
       "id": "theta",
@@ -320,10 +341,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "ثيتا",
+        "en": "Theta",
+        "translitLatin": ";yta",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -331,11 +353,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/θ/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 9
     },
     {
       "id": "iota",
@@ -352,10 +376,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "يوتا",
+        "en": "Iota",
+        "translitLatin": "iwta",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -363,11 +388,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ i/, / j/ (before vowels), /ɪ/ (after vowels to form diphthongs)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 10
     },
     {
       "id": "kappa",
@@ -384,10 +411,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "كبّا",
+        "en": "Kappa",
+        "translitLatin": "kappa",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -395,11 +423,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 20
     },
     {
       "id": "laula",
@@ -416,10 +446,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "لولا/لافلا",
+        "en": "Laula",
+        "translitLatin": "loula",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -427,11 +458,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 30
     },
     {
       "id": "me",
@@ -448,10 +481,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "مي",
+        "en": "Me",
+        "translitLatin": "mi",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -459,11 +493,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 40
     },
     {
       "id": "ne",
@@ -480,10 +516,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "ني",
+        "en": "Ne",
+        "translitLatin": "ni",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -491,11 +528,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 50
     },
     {
       "id": "ksi",
@@ -512,10 +551,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "إكسي",
+        "en": "Kxi",
+        "translitLatin": "xi",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -523,11 +563,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ k s/, [e̞ k s] (usually following a consonant, or sometimes when starting a word)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 60
     },
     {
       "id": "omicron",
@@ -544,10 +586,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "أو",
+        "en": "Ou",
+        "translitLatin": "o",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -555,11 +598,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ o̞/ (ⲟⲩ = / u/)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 70
     },
     {
       "id": "pi",
@@ -576,10 +621,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "بي",
+        "en": "Pi",
+        "translitLatin": "pi",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -587,11 +633,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ p/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 80
     },
     {
       "id": "ro",
@@ -608,10 +656,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "رو",
+        "en": "Ro",
+        "translitLatin": "ro",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -619,11 +668,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 100
     },
     {
       "id": "semma",
@@ -640,10 +691,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "سيما",
+        "en": "Semma",
+        "translitLatin": "cima",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -651,11 +703,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 200
     },
     {
       "id": "tau",
@@ -672,10 +726,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "تاف",
+        "en": "Tau",
+        "translitLatin": "tau",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -683,11 +738,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ t/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 300
     },
     {
       "id": "upsilon",
@@ -704,10 +761,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "إبسيلون",
+        "en": "He",
+        "translitLatin": "u'ilon",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -715,11 +773,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ i/, / w/ (between \"ⲟ\" and another vowel except \"ⲱ\"), / v/ (after /ɑ/ (ⲁ or / e̞/ (ⲉ)), / u/ (digraph \"ⲟⲩ\")",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 400
     },
     {
       "id": "phi",
@@ -736,10 +796,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "في",
+        "en": "Phi",
+        "translitLatin": "vi",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -747,11 +808,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ f/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 500
     },
     {
       "id": "khi",
@@ -768,10 +831,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "كي، خي، شي",
+        "en": "Khi",
+        "translitLatin": ",i",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -779,11 +843,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ k/ (if the word is Coptic in origin), / x/ (if the word is Greek in origin), /ç/ (if the word is Greek in origin but before / e̞/ or / i/)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 600
     },
     {
       "id": "psi",
@@ -800,10 +866,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "بسي",
+        "en": "Pxi",
+        "translitLatin": "'i",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -811,11 +878,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "[p s], [e̞ p s] (usually following a consonant)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 700
     },
     {
       "id": "omega",
@@ -832,10 +901,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "أوو",
+        "en": "O",
+        "translitLatin": "w",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -843,11 +913,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ o̞ː/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 800
     },
     {
       "id": "shai",
@@ -864,10 +936,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "شاي",
+        "en": "Sai",
+        "translitLatin": "sai",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -875,11 +948,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": null
     },
     {
       "id": "fai",
@@ -896,10 +971,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "فاي",
+        "en": "Fai",
+        "translitLatin": "fai",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -907,11 +983,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": 90
     },
     {
       "id": "khai",
@@ -928,10 +1006,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "خاي",
+        "en": "Hai",
+        "translitLatin": "qai",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -939,11 +1018,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": null
     },
     {
       "id": "hori",
@@ -960,10 +1041,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "هوري",
+        "en": "Hori",
+        "translitLatin": "hwri",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -971,11 +1053,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": null
     },
     {
       "id": "janja",
@@ -992,10 +1076,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "جنجا",
+        "en": "Dandia",
+        "translitLatin": "janja",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -1003,11 +1088,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ g/, / d͡ʒ/ (before / e̞/ or / i/)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": null
     },
     {
       "id": "cima",
@@ -1024,10 +1111,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "تشيما",
+        "en": "Cima",
+        "translitLatin": "[ima",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -1035,11 +1123,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ tʃ/, [e̞ tʃ] (usually following a consonant)",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": null
     },
     {
       "id": "ti",
@@ -1056,10 +1146,11 @@
       "noExampleWords": false,
       "name": {
         "coptic": null,
-        "ar": null,
-        "en": null,
-        "translitLatin": null,
-        "source": null,
+        "ar": "تي",
+        "en": "Ti",
+        "translitLatin": "ti",
+        "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
         "reviewed": false
       },
       "sound": {
@@ -1067,11 +1158,13 @@
         "en": null,
         "ruleAr": null,
         "ruleEn": null,
-        "ipa": null,
-        "source": null,
+        "ipa": "/ t i/",
+        "source": "https://en.wikipedia.org/wiki/Coptic_script",
+        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
         "reviewed": false
       },
-      "words": []
+      "words": [],
+      "numericValue": null
     }
   ]
 }
