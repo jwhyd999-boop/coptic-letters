@@ -7,7 +7,7 @@ const I18N = {
     'home.cta':'افتح الحرف','home.all':'كل الحروف','home.next':'اللي جاي',
     'home.lessons':'٨ دروس','home.games':'٤ ألعاب',
     'common.soon':'قريب','common.draft':'مسودة',
-    'foot.draft':'نسخة أولى للمراجعة — الحرف الأول بس',
+    'foot.draft':'٣٢ حرف · المحتوى لسه محتاج مراجعة معلم',
     'letter.back':'رجوع','letter.count':'الحرف {n} من ٣٢','letter.upper':'الكبير','letter.lower':'الصغير',
     'letter.nameTitle':'اسم الحرف','letter.soundTitle':'صوته','letter.wordsTitle':'كلمات تبدأ بيه',
     'letter.listenName':'اسمع الاسم','letter.listenSound':'اسمع الصوت','letter.audioSoon':'الصوت قريب',
@@ -37,7 +37,7 @@ const I18N = {
     'home.cta':'Open the letter','home.all':'All letters','home.next':'Coming next',
     'home.lessons':'8 lessons','home.games':'4 games',
     'common.soon':'Soon','common.draft':'Draft',
-    'foot.draft':'First preview — one letter only',
+    'foot.draft':'32 letters · content still needs a teacher review',
     'letter.back':'Back','letter.count':'Letter {n} of 32','letter.upper':'Capital','letter.lower':'Small',
     'letter.nameTitle':'Its name','letter.soundTitle':'Its sound','letter.wordsTitle':'Words that start with it',
     'letter.listenName':'Hear the name','letter.listenSound':'Hear the sound','letter.audioSoon':'Audio soon',
@@ -271,7 +271,7 @@ function renderLetter(){
       <p class="ipa" dir="ltr">${esc(L.sound.ipa)}</p>
       <div class="play-row">
         <button class="play-big" data-audio="audio-${L.id}-name.m4a">${ICON.speaker}<span data-label>${esc(t('letter.listenName'))}</span></button>
-        <button class="play-ghost" data-audio="audio-${L.id}-sound.m4a">${ICON.speaker}<span data-label>${esc(t('letter.listenSound'))}</span></button>
+        ${L.sound.ipa && L.sound.ipa !== '—' ? `<button class="play-ghost" data-audio="audio-${L.id}-sound.m4a">${ICON.speaker}<span data-label>${esc(t('letter.listenSound'))}</span></button>` : ''}
       </div>
     </section>
 
