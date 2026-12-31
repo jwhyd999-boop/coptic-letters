@@ -95,12 +95,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲃⲏⲧⲁ",
         "ar": "بيتا",
         "en": "Beta",
         "translitLatin": "byta",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -167,12 +167,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲅⲁⲙⲙⲁ",
         "ar": "غما",
         "en": "Gamma",
         "translitLatin": "gamma",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -215,12 +215,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲇⲁⲗⲇⲁ",
         "ar": "دلتا",
         "en": "Dalda",
         "translitLatin": "delta",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -275,12 +275,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲉⲓ",
         "ar": "إي",
         "en": "Ei",
         "translitLatin": "ei",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -382,12 +382,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲍⲏⲧⲁ",
         "ar": "زيتا",
         "en": "Zeta",
         "translitLatin": "zyta",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -417,12 +417,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲏⲧⲁ",
         "ar": "إيتا",
         "en": "Eta",
         "translitLatin": "yta",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -489,12 +489,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲑⲏⲧⲁ",
         "ar": "ثيتا",
         "en": "Theta",
         "translitLatin": ";yta",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -549,12 +549,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲓⲱⲧⲁ",
         "ar": "يوتا",
         "en": "Iota",
         "translitLatin": "iwta",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -621,12 +621,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲕⲁⲡⲡⲁ",
         "ar": "كبّا",
         "en": "Kappa",
         "translitLatin": "kappa",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -693,12 +693,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲗⲁⲩⲗⲁ",
         "ar": "لولا/لافلا",
         "en": "Laula",
         "translitLatin": "loula",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -765,12 +765,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲙⲓ",
         "ar": "مي",
         "en": "Me",
         "translitLatin": "mi",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -837,12 +837,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲛⲓ",
         "ar": "ني",
         "en": "Ne",
         "translitLatin": "ni",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -909,12 +909,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲝⲓ",
         "ar": "إكسي",
         "en": "Kxi",
         "translitLatin": "xi",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -944,12 +944,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲟ",
         "ar": "أو",
         "en": "Ou",
         "translitLatin": "o",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1016,12 +1016,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲡⲓ",
         "ar": "بي",
         "en": "Pi",
         "translitLatin": "pi",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1088,12 +1088,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲣⲟ",
         "ar": "رو",
         "en": "Ro",
         "translitLatin": "ro",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1160,12 +1160,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲥⲓⲙⲁ",
         "ar": "سيما",
         "en": "Semma",
         "translitLatin": "cima",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1232,12 +1232,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲧⲁⲩ",
         "ar": "تاف",
         "en": "Tau",
         "translitLatin": "tau",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1339,12 +1339,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲫⲓ",
         "ar": "في",
         "en": "Phi",
         "translitLatin": "vi",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1411,12 +1411,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲭⲓ",
         "ar": "كي، خي، شي",
         "en": "Khi",
         "translitLatin": ",i",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1483,12 +1483,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲯⲓ",
         "ar": "بسي",
         "en": "Pxi",
         "translitLatin": "'i",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1615,12 +1615,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ϣⲁⲓ",
         "ar": "شاي",
         "en": "Sai",
         "translitLatin": "sai",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1687,12 +1687,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ϥⲁⲓ",
         "ar": "فاي",
         "en": "Fai",
         "translitLatin": "fai",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1759,12 +1759,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ϧⲁⲓ",
         "ar": "خاي",
         "en": "Hai",
         "translitLatin": "qai",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1831,12 +1831,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ϩⲟⲣⲓ",
         "ar": "هوري",
         "en": "Hori",
         "translitLatin": "hwri",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1903,12 +1903,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ϫⲁⲛϫⲁ",
         "ar": "جنجا",
         "en": "Dandia",
         "translitLatin": "janja",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -1975,12 +1975,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ϭⲓⲙⲁ",
         "ar": "تشيما",
         "en": "Cima",
         "translitLatin": "[ima",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
@@ -2047,12 +2047,12 @@
       "available": true,
       "noExampleWords": false,
       "name": {
-        "coptic": null,
+        "coptic": "ⲧⲓ",
         "ar": "تي",
         "en": "Ti",
         "translitLatin": "ti",
         "source": "https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
-        "sourceNote": "Arabic name and Latin transliteration from the St-Takla alphabet table; English name from the Wikimedia Commons glyph file name for the same letter.",
+        "sourceNote": "Coptic-script letter name from the Tibaki (Bohairic course) letter table; Arabic name and Latin transliteration from St-Takla.",
         "reviewed": false
       },
       "sound": {
