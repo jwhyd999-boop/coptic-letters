@@ -1,0 +1,1077 @@
+{
+  "meta": {
+    "title": "الحروف القبطية | Coptic Letters",
+    "version": "0.1.0",
+    "deliverable": "letter-1-preview",
+    "dialect": "Bohairic (Greco-Bohairic liturgical pronunciation)",
+    "reviewPolicy": "كل عنصر فيه reviewed:false لحد ما معلم يوافق عليه. الحقول الفاضية = محتاجة مراجعة، متخمناش.",
+    "audioPolicy": "ملفات صوت AI من الترانسليتريشن العربي، مسارات ثابتة: audio/<letter-id>/<key>.m4a",
+    "audioBase": "audio/"
+  },
+  "letters": [
+    {
+      "id": "alpha",
+      "order": 1,
+      "glyph": {
+        "upper": "Ⲁ",
+        "lower": "ⲁ"
+      },
+      "unicode": {
+        "upper": "U+2C80",
+        "lower": "U+2C81"
+      },
+      "available": true,
+      "noExampleWords": false,
+      "name": {
+        "coptic": "ⲁⲗⲫⲁ",
+        "ar": "ألفا",
+        "en": "Alpha",
+        "translitLatin": "alpha",
+        "source": "https://www.polisjerusalem.org/wp-content/uploads/Tibaki-3-4_excerpt.pdf",
+        "sourceNote": "Tibaki (Bohairic Coptic course), letter table: ⲁ | ⲁⲗⲫⲁ | /a/. Arabic name «ألفا» per St-Takla Coptic alphabet table: https://st-takla.org/books/pauline-todary/coptic-language/alphabet.html",
+        "reviewed": false
+      },
+      "sound": {
+        "ar": "أَلِف مفتوحة ممدودة، زي الألف في «باب»",
+        "en": "An open long a, like the a in “father”",
+        "ruleAr": "Ⲁ صوت واحد ثابت: بيتنطق «آ» في كل مكان في الكلمة، مش بيتغير زي بعض الحروف التانية.",
+        "ruleEn": "Ⲁ has one fixed sound: an open “a”, the same wherever it sits in a word.",
+        "ipa": "/a/ (Greco-Bohairic /ä/)",
+        "source": "https://www.polisjerusalem.org/wp-content/uploads/Tibaki-3-4_excerpt.pdf",
+        "sourceNote": "Tibaki letter table gives /a/ for ⲁ; Wikipedia Coptic script gives Greco-Bohairic /ä/ for Ⲁ: https://en.wikipedia.org/wiki/Coptic_script",
+        "reviewed": false
+      },
+      "words": [
+        {
+          "id": "alou",
+          "coptic": "ⲁⲗⲟⲩ",
+          "translitLatin": "alou",
+          "translitAr": "أَلُو",
+          "meaningAr": "طفل",
+          "meaningEn": "child",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%81%E2%B2%97%E2%B2%9F%E2%B2%A9",
+          "sourceNote": "Wiktionary, Coptic: ⲁⲗⲟⲩ “child” (Bohairic), referencing Černý.",
+          "reviewed": false
+        },
+        {
+          "id": "agape",
+          "coptic": "ⲁⲅⲁⲡⲏ",
+          "translitLatin": "agapē",
+          "translitAr": "أَغَابِي",
+          "meaningAr": "محبة",
+          "meaningEn": "love",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%81%E2%B2%85%E2%B2%81%E2%B2%A1%E2%B2%8F",
+          "sourceNote": "Wiktionary, Coptic: ⲁⲅⲁⲡⲏ “love” (Sahidic and Bohairic), referencing Crum.",
+          "reviewed": false
+        },
+        {
+          "id": "abba",
+          "coptic": "ⲁⲃⲃⲁ",
+          "translitLatin": "abba",
+          "translitAr": "أَبَّا",
+          "meaningAr": "أب",
+          "meaningEn": "father",
+          "illustration": "father",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%81%E2%B2%83%E2%B2%83%E2%B2%81",
+          "sourceNote": "Wiktionary, Coptic: ⲁⲃⲃⲁ, variant of ⲁⲡⲁ “father”, the usual Bohairic form, referencing Crum p.13.",
+          "reviewed": false
+        }
+      ],
+      "numericValue": 1
+    },
+    {
+      "id": "beta",
+      "order": 2,
+      "glyph": {
+        "upper": "Ⲃ",
+        "lower": "ⲃ"
+      },
+      "unicode": {
+        "upper": "U+2C82",
+        "lower": "U+2C83"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "gamma",
+      "order": 3,
+      "glyph": {
+        "upper": "Ⲅ",
+        "lower": "ⲅ"
+      },
+      "unicode": {
+        "upper": "U+2C84",
+        "lower": "U+2C85"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "dalda",
+      "order": 4,
+      "glyph": {
+        "upper": "Ⲇ",
+        "lower": "ⲇ"
+      },
+      "unicode": {
+        "upper": "U+2C86",
+        "lower": "U+2C87"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "ei",
+      "order": 5,
+      "glyph": {
+        "upper": "Ⲉ",
+        "lower": "ⲉ"
+      },
+      "unicode": {
+        "upper": "U+2C88",
+        "lower": "U+2C89"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "sou",
+      "order": 6,
+      "glyph": {
+        "upper": "Ⲋ",
+        "lower": "ⲋ"
+      },
+      "unicode": {
+        "upper": "U+2C8A",
+        "lower": "U+2C8B"
+      },
+      "available": false,
+      "noExampleWords": true,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "zeta",
+      "order": 7,
+      "glyph": {
+        "upper": "Ⲍ",
+        "lower": "ⲍ"
+      },
+      "unicode": {
+        "upper": "U+2C8C",
+        "lower": "U+2C8D"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "eta",
+      "order": 8,
+      "glyph": {
+        "upper": "Ⲏ",
+        "lower": "ⲏ"
+      },
+      "unicode": {
+        "upper": "U+2C8E",
+        "lower": "U+2C8F"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "theta",
+      "order": 9,
+      "glyph": {
+        "upper": "Ⲑ",
+        "lower": "ⲑ"
+      },
+      "unicode": {
+        "upper": "U+2C90",
+        "lower": "U+2C91"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "iota",
+      "order": 10,
+      "glyph": {
+        "upper": "Ⲓ",
+        "lower": "ⲓ"
+      },
+      "unicode": {
+        "upper": "U+2C92",
+        "lower": "U+2C93"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "kappa",
+      "order": 11,
+      "glyph": {
+        "upper": "Ⲕ",
+        "lower": "ⲕ"
+      },
+      "unicode": {
+        "upper": "U+2C94",
+        "lower": "U+2C95"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "laula",
+      "order": 12,
+      "glyph": {
+        "upper": "Ⲗ",
+        "lower": "ⲗ"
+      },
+      "unicode": {
+        "upper": "U+2C96",
+        "lower": "U+2C97"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "me",
+      "order": 13,
+      "glyph": {
+        "upper": "Ⲙ",
+        "lower": "ⲙ"
+      },
+      "unicode": {
+        "upper": "U+2C98",
+        "lower": "U+2C99"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "ne",
+      "order": 14,
+      "glyph": {
+        "upper": "Ⲛ",
+        "lower": "ⲛ"
+      },
+      "unicode": {
+        "upper": "U+2C9A",
+        "lower": "U+2C9B"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "ksi",
+      "order": 15,
+      "glyph": {
+        "upper": "Ⲝ",
+        "lower": "ⲝ"
+      },
+      "unicode": {
+        "upper": "U+2C9C",
+        "lower": "U+2C9D"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "omicron",
+      "order": 16,
+      "glyph": {
+        "upper": "Ⲟ",
+        "lower": "ⲟ"
+      },
+      "unicode": {
+        "upper": "U+2C9E",
+        "lower": "U+2C9F"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "pi",
+      "order": 17,
+      "glyph": {
+        "upper": "Ⲡ",
+        "lower": "ⲡ"
+      },
+      "unicode": {
+        "upper": "U+2CA0",
+        "lower": "U+2CA1"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "ro",
+      "order": 18,
+      "glyph": {
+        "upper": "Ⲣ",
+        "lower": "ⲣ"
+      },
+      "unicode": {
+        "upper": "U+2CA2",
+        "lower": "U+2CA3"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "semma",
+      "order": 19,
+      "glyph": {
+        "upper": "Ⲥ",
+        "lower": "ⲥ"
+      },
+      "unicode": {
+        "upper": "U+2CA4",
+        "lower": "U+2CA5"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "tau",
+      "order": 20,
+      "glyph": {
+        "upper": "Ⲧ",
+        "lower": "ⲧ"
+      },
+      "unicode": {
+        "upper": "U+2CA6",
+        "lower": "U+2CA7"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "upsilon",
+      "order": 21,
+      "glyph": {
+        "upper": "Ⲩ",
+        "lower": "ⲩ"
+      },
+      "unicode": {
+        "upper": "U+2CA8",
+        "lower": "U+2CA9"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "phi",
+      "order": 22,
+      "glyph": {
+        "upper": "Ⲫ",
+        "lower": "ⲫ"
+      },
+      "unicode": {
+        "upper": "U+2CAA",
+        "lower": "U+2CAB"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "khi",
+      "order": 23,
+      "glyph": {
+        "upper": "Ⲭ",
+        "lower": "ⲭ"
+      },
+      "unicode": {
+        "upper": "U+2CAC",
+        "lower": "U+2CAD"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "psi",
+      "order": 24,
+      "glyph": {
+        "upper": "Ⲯ",
+        "lower": "ⲯ"
+      },
+      "unicode": {
+        "upper": "U+2CAE",
+        "lower": "U+2CAF"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "omega",
+      "order": 25,
+      "glyph": {
+        "upper": "Ⲱ",
+        "lower": "ⲱ"
+      },
+      "unicode": {
+        "upper": "U+2CB0",
+        "lower": "U+2CB1"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "shai",
+      "order": 26,
+      "glyph": {
+        "upper": "Ϣ",
+        "lower": "ϣ"
+      },
+      "unicode": {
+        "upper": "U+03E2",
+        "lower": "U+03E3"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "fai",
+      "order": 27,
+      "glyph": {
+        "upper": "Ϥ",
+        "lower": "ϥ"
+      },
+      "unicode": {
+        "upper": "U+03E4",
+        "lower": "U+03E5"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "khai",
+      "order": 28,
+      "glyph": {
+        "upper": "Ϧ",
+        "lower": "ϧ"
+      },
+      "unicode": {
+        "upper": "U+03E6",
+        "lower": "U+03E7"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "hori",
+      "order": 29,
+      "glyph": {
+        "upper": "Ϩ",
+        "lower": "ϩ"
+      },
+      "unicode": {
+        "upper": "U+03E8",
+        "lower": "U+03E9"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "janja",
+      "order": 30,
+      "glyph": {
+        "upper": "Ϫ",
+        "lower": "ϫ"
+      },
+      "unicode": {
+        "upper": "U+03EA",
+        "lower": "U+03EB"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "cima",
+      "order": 31,
+      "glyph": {
+        "upper": "Ϭ",
+        "lower": "ϭ"
+      },
+      "unicode": {
+        "upper": "U+03EC",
+        "lower": "U+03ED"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    },
+    {
+      "id": "ti",
+      "order": 32,
+      "glyph": {
+        "upper": "Ϯ",
+        "lower": "ϯ"
+      },
+      "unicode": {
+        "upper": "U+03EE",
+        "lower": "U+03EF"
+      },
+      "available": false,
+      "noExampleWords": false,
+      "name": {
+        "coptic": null,
+        "ar": null,
+        "en": null,
+        "translitLatin": null,
+        "source": null,
+        "reviewed": false
+      },
+      "sound": {
+        "ar": null,
+        "en": null,
+        "ruleAr": null,
+        "ruleEn": null,
+        "ipa": null,
+        "source": null,
+        "reviewed": false
+      },
+      "words": []
+    }
+  ]
+}
