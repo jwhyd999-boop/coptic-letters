@@ -303,3 +303,9 @@ html[dir="rtl"] .rev-cop,html[dir="rtl"] dd[dir="ltr"]{text-align:right}
 .glyph-label{font-size:12.5px;color:var(--ink-3);font-weight:700}
 .rev-title{font-size:19px;font-weight:800;margin:0 0 10px;line-height:1.25}
 .rev-title.is-coptic{font-family:var(--font-coptic);font-size:26px;font-weight:400}
+
+/* icons must never shrink inside flex rows */
+.play-big svg,.play-ghost svg,.word-play svg,.btn svg,.nav-back svg{flex:none}
+.play-big svg,.play-ghost svg{width:24px;height:24px}
+.word-play svg{width:22px;height:22px}
+.btn svg{width:18px;height:18px}
