@@ -13,6 +13,8 @@ const I18N = {
     'letter.listenName':'اسمع الاسم','letter.listenSound':'اسمع الصوت','letter.audioSoon':'الصوت قريب',
     'letter.draftNote':'المحتوى ده مسودة محتاجة موافقة معلم. الأصوات مولّدة بالـAI من الترانسليتريشن العربي، وكل عنصر مسجّل بمصدره في ملف المحتوى.',
     'letter.soonBody':'الحرف ده لسه مش جاهز.',
+    'letter.noWords':'الحرف ده مش بيبدأ كلمات — ده رقم ٦ في الحساب القبطي.',
+    'letter.moreWords':'كلمات أكتر جاية قريب.',
     'review.title':'مراجعة المحتوى','review.sub':'كل عنصر بمصدره — وافق عليه أو سيبه مسودة',
     'review.count':'{a} من {b} معتمد','review.items':'عنصر','review.approve':'موافقة','review.approved':'معتمد',
     'review.undo':'رجوع لمسودة','review.source':'المصدر','review.play':'اسمع',
@@ -41,6 +43,8 @@ const I18N = {
     'letter.listenName':'Hear the name','letter.listenSound':'Hear the sound','letter.audioSoon':'Audio soon',
     'letter.draftNote':'This content is a draft waiting for a teacher. The audio is AI, generated from the Arabic transliteration, and every item records its source in the content file.',
     'letter.soonBody':'This letter is not ready yet.',
+    'letter.noWords':'This letter never starts a word: it is the Coptic numeral 6.',
+    'letter.moreWords':'More words soon.',
     'review.title':'Content review','review.sub':'Every item with its source — approve it or leave it as a draft',
     'review.count':'{a} of {b} approved','review.items':'items','review.approve':'Approve','review.approved':'Approved',
     'review.undo':'Back to draft','review.source':'Source','review.play':'Listen',
@@ -66,7 +70,27 @@ const ICON = {
   child:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3.2"/><path d="M5.8 20v-2.4a6.2 6.2 0 0 1 12.4 0V20"/></svg>',
   heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.2S4.6 15.6 4.6 10.6A4.2 4.2 0 0 1 12 7.9a4.2 4.2 0 0 1 7.4 2.7c0 5-7.4 9.6-7.4 9.6z"/></svg>',
   father:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="7" r="3"/><path d="M2.8 20v-2a5.7 5.7 0 0 1 11.4 0v2"/><circle cx="17.6" cy="13.2" r="2.2"/><path d="M14 20v-1.4a3.6 3.6 0 0 1 7.2 0V20"/></svg>',
-  word:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 12h14M5 18h9"/></svg>'
+  word:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 12h14M5 18h9"/></svg>',
+  eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.1"/><path d="M2.5 12S6 6.4 12 6.4 21.5 12 21.5 12 18 17.6 12 17.6 2.5 12 2.5 12z"/></svg>',
+  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>',
+  moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.4 8.4 0 1 0 10.5 10.5z"/></svg>',
+  water:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5c2 0 2-1.6 4-1.6s2 1.6 4 1.6 2-1.6 4-1.6 2 1.6 4 1.6M3 13c2 0 2-1.6 4-1.6s2 1.6 4 1.6 2-1.6 4-1.6 2 1.6 4 1.6M3 17.5c2 0 2-1.6 4-1.6s2 1.6 4 1.6 2-1.6 4-1.6 2 1.6 4 1.6"/></svg>',
+  house:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M9.5 20v-5h5v5"/></svg>',
+  fish:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12s3-4.2 7.5-4.2S18 12 18 12s-3 4.2-7.5 4.2S3 12 3 12z"/><path d="M18 12l3.2-2.6v5.2z"/><circle cx="7.6" cy="11.2" r=".9"/></svg>',
+  bird:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5c3.5 0 5-2 6.2-4.6C11.6 9 13 7 15.6 7c1.6 0 2.6 1 2.6 2.4 0 2-1.6 3.2-3.6 3.2-1 0-1.8-.2-2.4-.5-1.4 2.6-3.4 4.4-8.2 4.4z"/><path d="M15.4 9.6h2.2"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>',
+  hand:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V6.4a1.6 1.6 0 0 1 3.2 0V11m0-.6V5.4a1.6 1.6 0 0 1 3.2 0v5m0-.4V7.4a1.6 1.6 0 0 1 3.2 0V14a6 6 0 0 1-6 6h-.8a5.2 5.2 0 0 1-5.2-5.2V11a1.6 1.6 0 0 1 3.2 0"/></svg>',
+  book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h6.2A2.8 2.8 0 0 1 13 8.3V19a2.4 2.4 0 0 0-2.4-2.4H4z"/><path d="M20 5.5h-6.2A2.8 2.8 0 0 0 11 8.3V19a2.4 2.4 0 0 1 2.4-2.4H20z"/></svg>',
+  dog:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5 4.4 5.8l3.6 1.1M18 9.5l1.6-3.7-3.6 1.1"/><path d="M6 9.5c0-2.2 2.7-3.7 6-3.7s6 1.5 6 3.7v3.6c0 2.9-2.7 5.2-6 5.2s-6-2.3-6-5.2z"/><circle cx="9.8" cy="11.4" r=".9"/><circle cx="14.2" cy="11.4" r=".9"/><path d="M11 14.4h2"/></svg>',
+  tree:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-4.2"/><path d="M12 4.2c-2.9 0-4.6 1.9-4.6 4 0 1.9 1.6 3.4 4.6 3.4s4.6-1.5 4.6-3.4c0-2.1-1.7-4-4.6-4z"/><path d="M9 20h6"/></svg>',
+  boat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15.5h16l-2.2 4H6.2z"/><path d="M12 15.5V5l6 10.5z"/></svg>',
+  lion:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.4"/><circle cx="12" cy="12" r="3.4"/><path d="M10.4 11.2h.1M13.5 11.2h.1M10.8 13.4h2.4"/></svg>',
+  king:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5 3 7l4.6 3.4L12 5l4.4 5.4L21 7l-1 10.5z"/><path d="M4 20h16"/></svg>',
+  mother:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6.4" r="3"/><path d="M6.2 20v-2.2a5.8 5.8 0 0 1 11.6 0V20"/><circle cx="18.6" cy="12.4" r="1.9"/></svg>',
+  girl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6.4" r="3"/><path d="M7.4 20 12 11.6 16.6 20z"/></svg>',
+  ear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.5a4.6 4.6 0 1 1 9.2 0c0 3.2-3.4 4-4.2 6.4-.4 1.3-1 2.1-2 2.1-1.3 0-2.2-1-2.2-2.4"/><path d="M11.2 8.6a1.9 1.9 0 0 1 3.7.6"/></svg>',
+  honey:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9.5h10v9a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M8.4 9.5V7.8A1.8 1.8 0 0 1 10.2 6h3.6a1.8 1.8 0 0 1 1.8 1.8v1.7"/><path d="M9.4 13.5h5.2"/></svg>',
+  shirt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5 4.5 7l1.8 4 2.2-1V20h7V10l2.2 1 1.8-4L15 4.5a3 3 0 0 1-6 0z"/></svg>'
 };
 
 const state = {
@@ -252,7 +276,9 @@ function renderLetter(){
     </section>
 
     <h2 class="section-title">${esc(t('letter.wordsTitle'))}</h2>
-    <ul class="words">${words}</ul>
+    ${L.noExampleWords
+      ? `<p class="empty">${esc(t('letter.noWords'))}</p>`
+      : `<ul class="words">${words}</ul>${L.words.length < 3 ? `<p class="empty">${esc(t('letter.moreWords'))}</p>` : ''}`}
 
     <div class="draft-strip"><span class="pill pill-draft">${esc(t('common.draft'))}</span>${esc(t('letter.draftNote'))}</div>
   </main>`;

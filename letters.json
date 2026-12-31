@@ -92,7 +92,7 @@
         "upper": "U+2C82",
         "lower": "U+2C83"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -104,16 +104,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ v/, (/ b/ before a consonant, at the end of a word, or in a name)",
+        "ar": "ڤ، وبتنطق ب قبل ساكن أو في آخر الكلمة",
+        "en": "v, and b before a consonant, at the end of a word, or in a name",
+        "ruleAr": "Ⲃ = ڤ جوه الكلمة، لكن ب في آخرها أو قبل ساكن، وفي الأسماء.",
+        "ruleEn": "Ⲃ is v inside a word, but b at the end, before a consonant, and in names.",
+        "ipa": "/v/, /b/ (final, before a consonant, in names)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "beta-1",
+          "coptic": "ⲃⲁⲗ",
+          "translitLatin": "bal",
+          "translitAr": "بال",
+          "meaningAr": "عين",
+          "meaningEn": "eye",
+          "illustration": "eye",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%83%E2%B2%81%E2%B2%97",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "beta-2",
+          "coptic": "ⲃⲉⲗⲑⲱⲛ",
+          "translitLatin": "velthon",
+          "translitAr": "ڤيلثون",
+          "meaningAr": "أسد",
+          "meaningEn": "lion",
+          "illustration": "lion",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%83%E2%B2%89%E2%B2%97%E2%B2%91%E2%B2%B1%E2%B2%9B",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "beta-3",
+          "coptic": "ⲃⲁⲥⲓⲗⲉⲩⲥ",
+          "translitLatin": "vasilevs",
+          "translitAr": "ڤاسيليڤس",
+          "meaningAr": "ملك",
+          "meaningEn": "king",
+          "illustration": "king",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%83%E2%B2%81%E2%B2%A5%E2%B2%93%E2%B2%97%E2%B2%89%E2%B2%A9%E2%B2%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 2
     },
     {
@@ -127,7 +164,7 @@
         "upper": "U+2C84",
         "lower": "U+2C85"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -139,16 +176,29 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ɣ/, / g/ (before / e̞/ or / i/), /ŋ/ (before / g/ or / k/)",
+        "ar": "غ، وبتنطق ج قبل «إي/ي» ون قبل «ج/ك»",
+        "en": "gh, and g before e or i, ng before g or k",
+        "ruleAr": "Ⲅ = غ، لكن ج قبل ⲉ أو ⲓ، ون قبل ⲅ أو ⲕ.",
+        "ruleEn": "Ⲅ is gh, but g before ⲉ or ⲓ, and ng before ⲅ or ⲕ.",
+        "ipa": "/ɣ/, /g/ (before e, i), /ŋ/ (before g, k)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "gamma-1",
+          "coptic": "ⲅⲁⲣ",
+          "translitLatin": "ghar",
+          "translitAr": "غار",
+          "meaningAr": "لأن / بسبب",
+          "meaningEn": "for, because",
+          "illustration": "word",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%85%E2%B2%81%E2%B2%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 3
     },
     {
@@ -162,7 +212,7 @@
         "upper": "U+2C86",
         "lower": "U+2C87"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -174,16 +224,41 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ð/, (/ d/ in a name)",
+        "ar": "ذ، وبتنطق د في الأسماء",
+        "en": "dh, and d in names",
+        "ruleAr": "Ⲇ = ذ، لكن د في أسماء الأعلام.",
+        "ruleEn": "Ⲇ is dh, but d in proper names.",
+        "ipa": "/ð/, /d/ (in names)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "dalda-1",
+          "coptic": "ⲇⲓⲕⲉⲟⲛ",
+          "translitLatin": "dhikeon",
+          "translitAr": "ذيكيون",
+          "meaningAr": "عدل",
+          "meaningEn": "justice",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%87%E2%B2%93%E2%B2%95%E2%B2%89%E2%B2%9F%E2%B2%9B",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "dalda-2",
+          "coptic": "ⲇⲉⲕⲉⲙⲃⲣⲓⲟⲥ",
+          "translitLatin": "dhekembrios",
+          "translitAr": "ذيكمبريوس",
+          "meaningAr": "ديسمبر",
+          "meaningEn": "December",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%87%E2%B2%89%E2%B2%95%E2%B2%89%E2%B2%99%E2%B2%83%E2%B2%A3%E2%B2%93%E2%B2%9F%E2%B2%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 4
     },
     {
@@ -197,7 +272,7 @@
         "upper": "U+2C88",
         "lower": "U+2C89"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -209,16 +284,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ e̞/",
+        "ar": "إيه قصيرة",
+        "en": "a short e",
+        "ruleAr": "Ⲉ = إيه قصيرة زي الكسرة الخفيفة.",
+        "ruleEn": "Ⲉ is a short e, like a light kasra.",
+        "ipa": "/e̞/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "ei-1",
+          "coptic": "ⲉϩⲟⲟⲩ",
+          "translitLatin": "ehoou",
+          "translitAr": "إهوو",
+          "meaningAr": "يوم",
+          "meaningEn": "day",
+          "illustration": "sun",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%89%CF%A9%E2%B2%9F%E2%B2%9F%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ei-2",
+          "coptic": "ⲉϫⲱⲣϩ",
+          "translitLatin": "edjorh",
+          "translitAr": "إجورح",
+          "meaningAr": "ليل",
+          "meaningEn": "night",
+          "illustration": "moon",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%89%CF%AB%E2%B2%B1%E2%B2%A3%CF%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ei-3",
+          "coptic": "ⲉⲃⲓⲱ",
+          "translitLatin": "ebio",
+          "translitAr": "إبيو",
+          "meaningAr": "عسل",
+          "meaningEn": "honey",
+          "illustration": "honey",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%89%E2%B2%83%E2%B2%93%E2%B2%B1",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 5
     },
     {
@@ -232,7 +344,7 @@
         "upper": "U+2C8A",
         "lower": "U+2C8B"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": true,
       "name": {
         "coptic": null,
@@ -244,13 +356,13 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "",
+        "en": "",
+        "ruleAr": "Ⲋ مش بيتنطق. ده الحرف رقم ٦ في الحساب القبطي وبس.",
+        "ruleEn": "Ⲋ has no sound: it is only the numeral 6.",
+        "ipa": "—",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
       "words": [],
@@ -267,7 +379,7 @@
         "upper": "U+2C8C",
         "lower": "U+2C8D"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -279,13 +391,13 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ z/",
+        "ar": "ز",
+        "en": "z",
+        "ruleAr": "Ⲍ = ز.",
+        "ruleEn": "Ⲍ is z.",
+        "ipa": "/z/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
       "words": [],
@@ -302,7 +414,7 @@
         "upper": "U+2C8E",
         "lower": "U+2C8F"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -314,16 +426,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ iː/",
+        "ar": "إي طويلة",
+        "en": "a long ee",
+        "ruleAr": "Ⲏ = إي طويلة زي الياء الممدودة.",
+        "ruleEn": "Ⲏ is a long ee.",
+        "ipa": "/iː/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "eta-1",
+          "coptic": "ⲏⲓ",
+          "translitLatin": "ii",
+          "translitAr": "إيي",
+          "meaningAr": "بيت",
+          "meaningEn": "house",
+          "illustration": "house",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%8F%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "eta-2",
+          "coptic": "ⲏⲣⲡ",
+          "translitLatin": "irp",
+          "translitAr": "إيرپ",
+          "meaningAr": "نبيت",
+          "meaningEn": "wine",
+          "illustration": "water",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%8F%E2%B2%A3%E2%B2%A1",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "eta-3",
+          "coptic": "ⲏⲣϫ",
+          "translitLatin": "irdj",
+          "translitAr": "إيرج",
+          "meaningAr": "فرخة",
+          "meaningEn": "chicken",
+          "illustration": "bird",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%8F%E2%B2%A3%CF%AB",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 8
     },
     {
@@ -337,7 +486,7 @@
         "upper": "U+2C90",
         "lower": "U+2C91"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -349,16 +498,41 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
+        "ar": "ث",
+        "en": "th",
+        "ruleAr": "Ⲑ = ث.",
+        "ruleEn": "Ⲑ is th.",
         "ipa": "/θ/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "theta-1",
+          "coptic": "ⲑⲱⲟⲩⲓ",
+          "translitLatin": "thooui",
+          "translitAr": "ثوؤي",
+          "meaningAr": "جزمة",
+          "meaningEn": "shoe",
+          "illustration": "word",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%91%E2%B2%B1%E2%B2%9F%E2%B2%A9%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "theta-2",
+          "coptic": "ⲑⲩⲥⲓⲁⲥⲧⲏⲣⲓⲟⲛ",
+          "translitLatin": "thysiastirion",
+          "translitAr": "ثيسياستيريون",
+          "meaningAr": "مذبح",
+          "meaningEn": "altar",
+          "illustration": "house",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%91%E2%B2%A9%E2%B2%A5%E2%B2%93%E2%B2%81%E2%B2%A5%E2%B2%A7%E2%B2%8F%E2%B2%A3%E2%B2%93%E2%B2%9F%E2%B2%9B",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 9
     },
     {
@@ -372,7 +546,7 @@
         "upper": "U+2C92",
         "lower": "U+2C93"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -384,16 +558,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ i/, / j/ (before vowels), /ɪ/ (after vowels to form diphthongs)",
+        "ar": "ي قصيرة",
+        "en": "a short i",
+        "ruleAr": "Ⲓ = ي قصيرة، وبتنطق ي ساكنة قبل حرف متحرك.",
+        "ruleEn": "Ⲓ is a short i, and a y sound before another vowel.",
+        "ipa": "/i/, /j/ (before a vowel)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "iota-1",
+          "coptic": "ⲓⲱⲧ",
+          "translitLatin": "iot",
+          "translitAr": "يوت",
+          "meaningAr": "أب",
+          "meaningEn": "father",
+          "illustration": "father",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%93%E2%B2%B1%E2%B2%A7",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "iota-2",
+          "coptic": "ⲓⲁⲣⲟ",
+          "translitLatin": "iaro",
+          "translitAr": "يارو",
+          "meaningAr": "نهر",
+          "meaningEn": "river",
+          "illustration": "water",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%93%E2%B2%81%E2%B2%A3%E2%B2%9F",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "iota-3",
+          "coptic": "ⲓⲟϩ",
+          "translitLatin": "ioh",
+          "translitAr": "يوح",
+          "meaningAr": "قمر",
+          "meaningEn": "moon",
+          "illustration": "moon",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%93%E2%B2%9F%CF%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 10
     },
     {
@@ -407,7 +618,7 @@
         "upper": "U+2C94",
         "lower": "U+2C95"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -419,16 +630,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ك",
+        "en": "k",
+        "ruleAr": "Ⲕ = ك.",
+        "ruleEn": "Ⲕ is k.",
+        "ipa": "/k/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "kappa-1",
+          "coptic": "ⲕⲁⲣⲁ",
+          "translitLatin": "kara",
+          "translitAr": "كارا",
+          "meaningAr": "راس",
+          "meaningEn": "head",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%95%E2%B2%81%E2%B2%A3%E2%B2%81",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "kappa-2",
+          "coptic": "ⲕⲁϩⲓ",
+          "translitLatin": "kahi",
+          "translitAr": "كاهي",
+          "meaningAr": "أرض",
+          "meaningEn": "earth",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%95%E2%B2%81%CF%A9%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "kappa-3",
+          "coptic": "ⲕⲁϯ",
+          "translitLatin": "kati",
+          "translitAr": "كاتي",
+          "meaningAr": "يفهم",
+          "meaningEn": "to understand",
+          "illustration": "book",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%95%E2%B2%81%CF%AF",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 20
     },
     {
@@ -442,7 +690,7 @@
         "upper": "U+2C96",
         "lower": "U+2C97"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -454,16 +702,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ل",
+        "en": "l",
+        "ruleAr": "Ⲗ = ل.",
+        "ruleEn": "Ⲗ is l.",
+        "ipa": "/l/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "laula-1",
+          "coptic": "ⲗⲁ",
+          "translitLatin": "la",
+          "translitAr": "لا",
+          "meaningAr": "بق / فم",
+          "meaningEn": "mouth",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%97%E2%B2%81",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "laula-2",
+          "coptic": "ⲗⲁⲃⲟ",
+          "translitLatin": "lavo",
+          "translitAr": "لاڤو",
+          "meaningAr": "أسد",
+          "meaningEn": "lion",
+          "illustration": "lion",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%97%E2%B2%81%E2%B2%83%E2%B2%9F",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "laula-3",
+          "coptic": "ⲗⲱⲃϣ",
+          "translitLatin": "lobsh",
+          "translitAr": "لوبش",
+          "meaningAr": "تاج",
+          "meaningEn": "crown",
+          "illustration": "king",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%97%E2%B2%B1%E2%B2%83%CF%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 30
     },
     {
@@ -477,7 +762,7 @@
         "upper": "U+2C98",
         "lower": "U+2C99"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -489,16 +774,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "م",
+        "en": "m",
+        "ruleAr": "Ⲙ = م.",
+        "ruleEn": "Ⲙ is m.",
+        "ipa": "/m/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "me-1",
+          "coptic": "ⲙⲁⲟⲩ",
+          "translitLatin": "maou",
+          "translitAr": "ماو",
+          "meaningAr": "مية",
+          "meaningEn": "water",
+          "illustration": "water",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%99%E2%B2%81%E2%B2%9F%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "me-2",
+          "coptic": "ⲙⲁⲁⲩ",
+          "translitLatin": "maau",
+          "translitAr": "ماو",
+          "meaningAr": "أم",
+          "meaningEn": "mother",
+          "illustration": "mother",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%99%E2%B2%81%E2%B2%81%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "me-3",
+          "coptic": "ⲙⲁϣϫ",
+          "translitLatin": "mashdj",
+          "translitAr": "ماشج",
+          "meaningAr": "ودن",
+          "meaningEn": "ear",
+          "illustration": "ear",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%99%E2%B2%81%CF%A3%CF%AB",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 40
     },
     {
@@ -512,7 +834,7 @@
         "upper": "U+2C9A",
         "lower": "U+2C9B"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -524,16 +846,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ن",
+        "en": "n",
+        "ruleAr": "Ⲛ = ن.",
+        "ruleEn": "Ⲛ is n.",
+        "ipa": "/n/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "ne-1",
+          "coptic": "ⲛⲏⲃ",
+          "translitLatin": "niv",
+          "translitAr": "نيڤ",
+          "meaningAr": "سيد / رب",
+          "meaningEn": "lord",
+          "illustration": "king",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%9B%E2%B2%8F%E2%B2%83",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ne-2",
+          "coptic": "ⲛⲏⲥⲟⲥ",
+          "translitLatin": "nisos",
+          "translitAr": "نيسوس",
+          "meaningAr": "جزيرة",
+          "meaningEn": "island",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%9B%E2%B2%8F%E2%B2%A5%E2%B2%9F%E2%B2%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ne-3",
+          "coptic": "ⲛⲁⲩ",
+          "translitLatin": "nau",
+          "translitAr": "ناو",
+          "meaningAr": "يشوف",
+          "meaningEn": "to see",
+          "illustration": "eye",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%9B%E2%B2%81%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 50
     },
     {
@@ -547,7 +906,7 @@
         "upper": "U+2C9C",
         "lower": "U+2C9D"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -559,13 +918,13 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ k s/, [e̞ k s] (usually following a consonant, or sometimes when starting a word)",
+        "ar": "كس",
+        "en": "ks",
+        "ruleAr": "Ⲝ = ك+س، وبتيجي في الكلمات اليونانية.",
+        "ruleEn": "Ⲝ is ks, mostly in Greek words.",
+        "ipa": "/ks/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
       "words": [],
@@ -582,7 +941,7 @@
         "upper": "U+2C9E",
         "lower": "U+2C9F"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -594,16 +953,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ o̞/ (ⲟⲩ = / u/)",
+        "ar": "و قصيرة",
+        "en": "a short o",
+        "ruleAr": "Ⲟ = و قصيرة، وⲟⲩ مع بعض بتنطق «و» مضمومة.",
+        "ruleEn": "Ⲟ is a short o; ⲟⲩ together is oo.",
+        "ipa": "/o̞/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "omicron-1",
+          "coptic": "ⲟⲟϩ",
+          "translitLatin": "ooh",
+          "translitAr": "أوح",
+          "meaningAr": "قمر",
+          "meaningEn": "moon",
+          "illustration": "moon",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%9F%E2%B2%9F%CF%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "omicron-2",
+          "coptic": "ⲟⲩϩⲟⲣ",
+          "translitLatin": "ouhor",
+          "translitAr": "أوهور",
+          "meaningAr": "كلب",
+          "meaningEn": "dog",
+          "illustration": "dog",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%9F%E2%B2%A9%CF%A9%E2%B2%9F%E2%B2%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "omicron-3",
+          "coptic": "ⲟⲩⲁⲓ",
+          "translitLatin": "ouai",
+          "translitAr": "واي",
+          "meaningAr": "واحد",
+          "meaningEn": "one",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%9F%E2%B2%A9%E2%B2%81%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 70
     },
     {
@@ -617,7 +1013,7 @@
         "upper": "U+2CA0",
         "lower": "U+2CA1"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -629,16 +1025,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ p/",
+        "ar": "پ",
+        "en": "p",
+        "ruleAr": "Ⲡ = پ.",
+        "ruleEn": "Ⲡ is p.",
+        "ipa": "/p/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "pi-1",
+          "coptic": "ⲡⲁⲧⲣⲟⲥ",
+          "translitLatin": "patros",
+          "translitAr": "پاتروس",
+          "meaningAr": "أب",
+          "meaningEn": "father",
+          "illustration": "father",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A1%E2%B2%81%E2%B2%A7%E2%B2%A3%E2%B2%9F%E2%B2%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "pi-2",
+          "coptic": "ⲡⲁⲧϣⲉⲗⲉⲧ",
+          "translitLatin": "patshelet",
+          "translitAr": "پاتشيلت",
+          "meaningAr": "عريس",
+          "meaningEn": "bridegroom",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A1%E2%B2%81%E2%B2%A7%CF%A3%E2%B2%89%E2%B2%97%E2%B2%89%E2%B2%A7",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "pi-3",
+          "coptic": "ⲡⲁⲣⲟⲓⲙⲓⲁ",
+          "translitLatin": "paroimia",
+          "translitAr": "پاروميا",
+          "meaningAr": "مثل",
+          "meaningEn": "proverb",
+          "illustration": "book",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A1%E2%B2%81%E2%B2%A3%E2%B2%9F%E2%B2%93%E2%B2%99%E2%B2%93%E2%B2%81",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 80
     },
     {
@@ -652,7 +1085,7 @@
         "upper": "U+2CA2",
         "lower": "U+2CA3"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -664,16 +1097,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ر",
+        "en": "r",
+        "ruleAr": "Ⲣ = ر.",
+        "ruleEn": "Ⲣ is r.",
+        "ipa": "/r/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "ro-1",
+          "coptic": "ⲣⲉ",
+          "translitLatin": "re",
+          "translitAr": "ري",
+          "meaningAr": "شمس",
+          "meaningEn": "sun",
+          "illustration": "sun",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A3%E2%B2%89",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ro-2",
+          "coptic": "ⲣⲁϣⲓ",
+          "translitLatin": "rashi",
+          "translitAr": "راشي",
+          "meaningAr": "يفرح",
+          "meaningEn": "to rejoice",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A3%E2%B2%81%CF%A3%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ro-3",
+          "coptic": "ⲣⲁⲙⲁⲟ",
+          "translitLatin": "ramao",
+          "translitAr": "راماو",
+          "meaningAr": "غني",
+          "meaningEn": "rich man",
+          "illustration": "king",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A3%E2%B2%81%E2%B2%99%E2%B2%81%E2%B2%9F",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 100
     },
     {
@@ -687,7 +1157,7 @@
         "upper": "U+2CA4",
         "lower": "U+2CA5"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -699,16 +1169,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "س",
+        "en": "s",
+        "ruleAr": "Ⲥ = س.",
+        "ruleEn": "Ⲥ is s.",
+        "ipa": "/s/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "semma-1",
+          "coptic": "ⲥⲁϫⲓ",
+          "translitLatin": "sadji",
+          "translitAr": "ساجي",
+          "meaningAr": "كلمة",
+          "meaningEn": "word",
+          "illustration": "book",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A5%E2%B2%81%CF%AB%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "semma-2",
+          "coptic": "ⲥϩⲓⲙⲉ",
+          "translitLatin": "shime",
+          "translitAr": "سهيمي",
+          "meaningAr": "ست",
+          "meaningEn": "woman",
+          "illustration": "mother",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A5%CF%A9%E2%B2%93%E2%B2%99%E2%B2%89",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "semma-3",
+          "coptic": "ⲥⲁⲣⲁϭⲱⲟⲩϣ",
+          "translitLatin": "sarachoush",
+          "translitAr": "ساراشوش",
+          "meaningAr": "أرنب",
+          "meaningEn": "hare",
+          "illustration": "bird",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A5%E2%B2%81%E2%B2%A3%E2%B2%81%CF%AD%E2%B2%B1%E2%B2%9F%E2%B2%A9%CF%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 200
     },
     {
@@ -722,7 +1229,7 @@
         "upper": "U+2CA6",
         "lower": "U+2CA7"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -734,16 +1241,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ t/",
+        "ar": "ت",
+        "en": "t",
+        "ruleAr": "Ⲧ = ت.",
+        "ruleEn": "Ⲧ is t.",
+        "ipa": "/t/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "tau-1",
+          "coptic": "ⲧⲉⲃⲧ",
+          "translitLatin": "tevt",
+          "translitAr": "تيڤت",
+          "meaningAr": "سمكة",
+          "meaningEn": "fish",
+          "illustration": "fish",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A7%E2%B2%89%E2%B2%83%E2%B2%A7",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "tau-2",
+          "coptic": "ⲧⲁⲩ",
+          "translitLatin": "tau",
+          "translitAr": "تاو",
+          "meaningAr": "جبل",
+          "meaningEn": "mountain",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A7%E2%B2%81%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "tau-3",
+          "coptic": "ⲧⲓⲙⲏ",
+          "translitLatin": "timi",
+          "translitAr": "تيمي",
+          "meaningAr": "كرامة",
+          "meaningEn": "honour",
+          "illustration": "king",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%A7%E2%B2%93%E2%B2%99%E2%B2%8F",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 300
     },
     {
@@ -757,7 +1301,7 @@
         "upper": "U+2CA8",
         "lower": "U+2CA9"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -769,13 +1313,13 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ i/, / w/ (between \"ⲟ\" and another vowel except \"ⲱ\"), / v/ (after /ɑ/ (ⲁ or / e̞/ (ⲉ)), / u/ (digraph \"ⲟⲩ\")",
+        "ar": "ي، وبتنطق ڤ بعد الألف أو الإيه، وو في «ⲟⲩ»",
+        "en": "i; v after a or e; oo in the pair ou",
+        "ruleAr": "Ⲩ = ي، لكن ڤ بعد ⲁ أو ⲉ، و«و» مضمومة في ⲟⲩ.",
+        "ruleEn": "Ⲩ is i, but v after ⲁ or ⲉ, and oo in ⲟⲩ.",
+        "ipa": "/i/, /v/ (after a, e), /u/ (with ⲟ)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
       "words": [],
@@ -792,7 +1336,7 @@
         "upper": "U+2CAA",
         "lower": "U+2CAB"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -804,16 +1348,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ f/",
+        "ar": "ف",
+        "en": "f",
+        "ruleAr": "Ⲫ = ف.",
+        "ruleEn": "Ⲫ is f.",
+        "ipa": "/f/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "phi-1",
+          "coptic": "ⲫⲓ",
+          "translitLatin": "fi",
+          "translitAr": "في",
+          "meaningAr": "بوسة",
+          "meaningEn": "kiss",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AB%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "phi-2",
+          "coptic": "ⲫⲁⲛⲟⲥ",
+          "translitLatin": "fanos",
+          "translitAr": "فانوس",
+          "meaningAr": "فانوس",
+          "meaningEn": "lantern",
+          "illustration": "sun",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AB%E2%B2%81%E2%B2%9B%E2%B2%9F%E2%B2%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "phi-3",
+          "coptic": "ⲫⲱⲥⲧⲏⲣ",
+          "translitLatin": "fostir",
+          "translitAr": "فوستير",
+          "meaningAr": "كوكب",
+          "meaningEn": "planet",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AB%E2%B2%B1%E2%B2%A5%E2%B2%A7%E2%B2%8F%E2%B2%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 500
     },
     {
@@ -827,7 +1408,7 @@
         "upper": "U+2CAC",
         "lower": "U+2CAD"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -839,16 +1420,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ k/ (if the word is Coptic in origin), / x/ (if the word is Greek in origin), /ç/ (if the word is Greek in origin but before / e̞/ or / i/)",
+        "ar": "ك في الكلمات القبطية، خ في اليونانية",
+        "en": "k in Coptic words, kh in Greek ones",
+        "ruleAr": "Ⲭ = ك في الكلمة القبطية، وخ في الكلمة اليونانية.",
+        "ruleEn": "Ⲭ is k in a Coptic word, kh in a Greek one.",
+        "ipa": "/k/ (Coptic), /x/ (Greek)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "khi-1",
+          "coptic": "ⲭⲓⲱⲛ",
+          "translitLatin": "khion",
+          "translitAr": "خيون",
+          "meaningAr": "تلج",
+          "meaningEn": "snow",
+          "illustration": "water",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AD%E2%B2%93%E2%B2%B1%E2%B2%9B",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "khi-2",
+          "coptic": "ⲭⲉⲣⲉ",
+          "translitLatin": "khere",
+          "translitAr": "خيري",
+          "meaningAr": "أهلاً",
+          "meaningEn": "hello",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AD%E2%B2%89%E2%B2%A3%E2%B2%89",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "khi-3",
+          "coptic": "ⲭⲓⲧⲱⲛ",
+          "translitLatin": "khiton",
+          "translitAr": "خيتون",
+          "meaningAr": "تونيك",
+          "meaningEn": "tunic",
+          "illustration": "shirt",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AD%E2%B2%93%E2%B2%A7%E2%B2%B1%E2%B2%9B",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 600
     },
     {
@@ -862,7 +1480,7 @@
         "upper": "U+2CAE",
         "lower": "U+2CAF"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -874,16 +1492,41 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "[p s], [e̞ p s] (usually following a consonant)",
+        "ar": "پس",
+        "en": "ps",
+        "ruleAr": "Ⲯ = پ+س، وبتيجي في الكلمات اليونانية.",
+        "ruleEn": "Ⲯ is ps, mostly in Greek words.",
+        "ipa": "/ps/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "psi-1",
+          "coptic": "ⲯⲓⲧ",
+          "translitLatin": "psit",
+          "translitAr": "پسيت",
+          "meaningAr": "تسعة",
+          "meaningEn": "nine",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AF%E2%B2%93%E2%B2%A7",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "psi-2",
+          "coptic": "ⲯⲁⲗⲙⲟⲥ",
+          "translitLatin": "psalmos",
+          "translitAr": "پسالموس",
+          "meaningAr": "مزمور",
+          "meaningEn": "psalm",
+          "illustration": "book",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%AF%E2%B2%81%E2%B2%97%E2%B2%99%E2%B2%9F%E2%B2%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 700
     },
     {
@@ -897,7 +1540,7 @@
         "upper": "U+2CB0",
         "lower": "U+2CB1"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -909,16 +1552,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ o̞ː/",
+        "ar": "و طويلة",
+        "en": "a long o",
+        "ruleAr": "Ⲱ = و طويلة، زي الواو الممدودة.",
+        "ruleEn": "Ⲱ is a long o.",
+        "ipa": "/o̞ː/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "omega-1",
+          "coptic": "ⲱⲛϩ",
+          "translitLatin": "onh",
+          "translitAr": "أونح",
+          "meaningAr": "حياة",
+          "meaningEn": "life",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%B1%E2%B2%9B%CF%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "omega-2",
+          "coptic": "ⲱⲣϣ",
+          "translitLatin": "orsh",
+          "translitAr": "أورش",
+          "meaningAr": "برد",
+          "meaningEn": "cold",
+          "illustration": "water",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%B1%E2%B2%A3%CF%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "omega-3",
+          "coptic": "ⲱⲣⲕ",
+          "translitLatin": "ork",
+          "translitAr": "أورك",
+          "meaningAr": "يحلف",
+          "meaningEn": "to swear",
+          "illustration": "word",
+          "source": "https://en.wiktionary.org/wiki/%E2%B2%B1%E2%B2%A3%E2%B2%95",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 800
     },
     {
@@ -932,7 +1612,7 @@
         "upper": "U+03E2",
         "lower": "U+03E3"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -944,16 +1624,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ش",
+        "en": "sh",
+        "ruleAr": "Ϣ = ش.",
+        "ruleEn": "Ϣ is sh.",
+        "ipa": "/ʃ/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "shai-1",
+          "coptic": "ϣⲏⲣⲓ",
+          "translitLatin": "shiri",
+          "translitAr": "شيري",
+          "meaningAr": "ولد",
+          "meaningEn": "boy",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%CF%A3%E2%B2%8F%E2%B2%A3%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "shai-2",
+          "coptic": "ϣⲉⲣⲓ",
+          "translitLatin": "sheri",
+          "translitAr": "شيري",
+          "meaningAr": "بنت",
+          "meaningEn": "girl",
+          "illustration": "girl",
+          "source": "https://en.wiktionary.org/wiki/%CF%A3%E2%B2%89%E2%B2%A3%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "shai-3",
+          "coptic": "ϣⲁϣϥ",
+          "translitLatin": "shashf",
+          "translitAr": "شاشف",
+          "meaningAr": "سبعة",
+          "meaningEn": "seven",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%CF%A3%E2%B2%81%CF%A3%CF%A5",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": null
     },
     {
@@ -967,7 +1684,7 @@
         "upper": "U+03E4",
         "lower": "U+03E5"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -979,16 +1696,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ف",
+        "en": "f",
+        "ruleAr": "Ϥ = ف.",
+        "ruleEn": "Ϥ is f.",
+        "ipa": "/f/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "fai-1",
+          "coptic": "ϥⲱ",
+          "translitLatin": "fo",
+          "translitAr": "فو",
+          "meaningAr": "شعر",
+          "meaningEn": "hair",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%CF%A5%E2%B2%B1",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "fai-2",
+          "coptic": "ϥⲧⲟⲩ",
+          "translitLatin": "ftou",
+          "translitAr": "فتو",
+          "meaningAr": "أربعة",
+          "meaningEn": "four",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%CF%A5%E2%B2%A7%E2%B2%9F%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "fai-3",
+          "coptic": "ϥⲁⲓ",
+          "translitLatin": "fai",
+          "translitAr": "فاي",
+          "meaningAr": "يشيل",
+          "meaningEn": "to carry",
+          "illustration": "hand",
+          "source": "https://en.wiktionary.org/wiki/%CF%A5%E2%B2%81%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": 90
     },
     {
@@ -1002,7 +1756,7 @@
         "upper": "U+03E6",
         "lower": "U+03E7"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -1014,16 +1768,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "خ",
+        "en": "kh",
+        "ruleAr": "Ϧ = خ.",
+        "ruleEn": "Ϧ is kh.",
+        "ipa": "/x/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "khai-1",
+          "coptic": "ϧⲣⲱⲟⲩ",
+          "translitLatin": "khroou",
+          "translitAr": "خروؤ",
+          "meaningAr": "صوت",
+          "meaningEn": "voice",
+          "illustration": "ear",
+          "source": "https://en.wiktionary.org/wiki/%CF%A7%E2%B2%A3%E2%B2%B1%E2%B2%9F%E2%B2%A9",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "khai-2",
+          "coptic": "ϧⲁ",
+          "translitLatin": "kha",
+          "translitAr": "خا",
+          "meaningAr": "كعب",
+          "meaningEn": "heel",
+          "illustration": "hand",
+          "source": "https://en.wiktionary.org/wiki/%CF%A7%E2%B2%81",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "khai-3",
+          "coptic": "ϧⲏⲧ",
+          "translitLatin": "khit",
+          "translitAr": "خيت",
+          "meaningAr": "شمال",
+          "meaningEn": "north",
+          "illustration": "star",
+          "source": "https://en.wiktionary.org/wiki/%CF%A7%E2%B2%8F%E2%B2%A7",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": null
     },
     {
@@ -1037,7 +1828,7 @@
         "upper": "U+03E8",
         "lower": "U+03E9"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -1049,16 +1840,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "",
+        "ar": "ه",
+        "en": "h",
+        "ruleAr": "Ϩ = هـ.",
+        "ruleEn": "Ϩ is h.",
+        "ipa": "/h/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "hori-1",
+          "coptic": "ϩⲁⲓ",
+          "translitLatin": "hai",
+          "translitAr": "هاي",
+          "meaningAr": "جوز",
+          "meaningEn": "husband",
+          "illustration": "father",
+          "source": "https://en.wiktionary.org/wiki/%CF%A9%E2%B2%81%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "hori-2",
+          "coptic": "ϩⲃⲟⲩⲣ",
+          "translitLatin": "hvour",
+          "translitAr": "هڤور",
+          "meaningAr": "إيد شمال",
+          "meaningEn": "left hand",
+          "illustration": "hand",
+          "source": "https://en.wiktionary.org/wiki/%CF%A9%E2%B2%83%E2%B2%9F%E2%B2%A9%E2%B2%A3",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "hori-3",
+          "coptic": "ϩⲁⲙⲏⲛ",
+          "translitLatin": "hamin",
+          "translitAr": "هامين",
+          "meaningAr": "آمين",
+          "meaningEn": "amen",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%CF%A9%E2%B2%81%E2%B2%99%E2%B2%8F%E2%B2%9B",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": null
     },
     {
@@ -1072,7 +1900,7 @@
         "upper": "U+03EA",
         "lower": "U+03EB"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -1084,16 +1912,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ g/, / d͡ʒ/ (before / e̞/ or / i/)",
+        "ar": "ج",
+        "en": "j",
+        "ruleAr": "Ϫ = ج، وبتنطق ج ناعمة قبل ⲉ أو ⲓ.",
+        "ruleEn": "Ϫ is j, soft before ⲉ or ⲓ.",
+        "ipa": "/g/, /dʒ/ (before e, i)",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "janja-1",
+          "coptic": "ϫⲟⲓ",
+          "translitLatin": "joi",
+          "translitAr": "جوي",
+          "meaningAr": "مركب",
+          "meaningEn": "boat",
+          "illustration": "boat",
+          "source": "https://en.wiktionary.org/wiki/%CF%AB%E2%B2%9F%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "janja-2",
+          "coptic": "ϫⲁϫ",
+          "translitLatin": "jadj",
+          "translitAr": "جاج",
+          "meaningAr": "راس",
+          "meaningEn": "head",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%CF%AB%E2%B2%81%CF%AB",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "janja-3",
+          "coptic": "ϫⲟⲉⲓⲧ",
+          "translitLatin": "joeit",
+          "translitAr": "جوييت",
+          "meaningAr": "شجرة زيتون",
+          "meaningEn": "olive tree",
+          "illustration": "tree",
+          "source": "https://en.wiktionary.org/wiki/%CF%AB%E2%B2%9F%E2%B2%89%E2%B2%93%E2%B2%A7",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": null
     },
     {
@@ -1107,7 +1972,7 @@
         "upper": "U+03EC",
         "lower": "U+03ED"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -1119,16 +1984,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ tʃ/, [e̞ tʃ] (usually following a consonant)",
+        "ar": "تش",
+        "en": "ch",
+        "ruleAr": "Ϭ = تش.",
+        "ruleEn": "Ϭ is ch.",
+        "ipa": "/tʃ/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "cima-1",
+          "coptic": "ϭⲁⲗⲁⲩϫ",
+          "translitLatin": "chalaush",
+          "translitAr": "شالاوش",
+          "meaningAr": "رجلين",
+          "meaningEn": "feet",
+          "illustration": "hand",
+          "source": "https://en.wiktionary.org/wiki/%CF%AD%E2%B2%81%E2%B2%97%E2%B2%81%E2%B2%A9%CF%AB",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "cima-2",
+          "coptic": "ϭⲓⲥⲓ",
+          "translitLatin": "chisi",
+          "translitAr": "شيسي",
+          "meaningAr": "ضهر",
+          "meaningEn": "back",
+          "illustration": "child",
+          "source": "https://en.wiktionary.org/wiki/%CF%AD%E2%B2%93%E2%B2%A5%E2%B2%93",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "cima-3",
+          "coptic": "ϭⲟⲙ",
+          "translitLatin": "chom",
+          "translitAr": "شوم",
+          "meaningAr": "قوي",
+          "meaningEn": "strong",
+          "illustration": "king",
+          "source": "https://en.wiktionary.org/wiki/%CF%AD%E2%B2%9F%E2%B2%99",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": null
     },
     {
@@ -1142,7 +2044,7 @@
         "upper": "U+03EE",
         "lower": "U+03EF"
       },
-      "available": false,
+      "available": true,
       "noExampleWords": false,
       "name": {
         "coptic": null,
@@ -1154,16 +2056,53 @@
         "reviewed": false
       },
       "sound": {
-        "ar": null,
-        "en": null,
-        "ruleAr": null,
-        "ruleEn": null,
-        "ipa": "/ t i/",
+        "ar": "تي",
+        "en": "ti",
+        "ruleAr": "Ϯ = تي، وبتيجي في أول الكلمة.",
+        "ruleEn": "Ϯ is ti.",
+        "ipa": "/ti/",
         "source": "https://en.wikipedia.org/wiki/Coptic_script",
-        "sourceNote": "Greco-Bohairic value from the Wikipedia Coptic script letter table. The Arabic explanation is still to be written and reviewed.",
+        "sourceNote": "Greco-Bohairic values from the Wikipedia Coptic script letter table.",
         "reviewed": false
       },
-      "words": [],
+      "words": [
+        {
+          "id": "ti-1",
+          "coptic": "ϯ",
+          "translitLatin": "ti",
+          "translitAr": "تي",
+          "meaningAr": "يدّي",
+          "meaningEn": "to give",
+          "illustration": "hand",
+          "source": "https://en.wiktionary.org/wiki/%CF%AF",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ti-2",
+          "coptic": "ϯⲥⲃⲱ",
+          "translitLatin": "tisbo",
+          "translitAr": "تيسبو",
+          "meaningAr": "يعلّم",
+          "meaningEn": "to teach",
+          "illustration": "book",
+          "source": "https://en.wiktionary.org/wiki/%CF%AF%E2%B2%A5%E2%B2%83%E2%B2%B1",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        },
+        {
+          "id": "ti-3",
+          "coptic": "ϯⲁⲗϭⲟ",
+          "translitLatin": "tialcho",
+          "translitAr": "تيالشو",
+          "meaningAr": "يشفي",
+          "meaningEn": "to heal",
+          "illustration": "heart",
+          "source": "https://en.wiktionary.org/wiki/%CF%AF%E2%B2%81%E2%B2%97%CF%AD%E2%B2%9F",
+          "sourceNote": "Wiktionary Coptic entry. Arabic meaning is a translation of the English gloss and needs a teacher's check.",
+          "reviewed": false
+        }
+      ],
       "numericValue": null
     }
   ]
